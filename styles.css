@@ -1,0 +1,146 @@
+/* ===== Global Styles ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif; /* Different font family */
+    background-color: #121826; /* Page background */
+    color: #e6e6e6;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7; /* Improved readability */
+}
+
+/* ===== Header ===== */
+header {
+    background: linear-gradient(135deg, #1f2933, #111827);
+    text-align: center; /* Text alignment*/
+    padding: 30px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6)
+}
+
+h1 {
+    color: #facc15; /* Gold highlight */
+    font-size: 2.8rem;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #94a3b8;
+    font-size: 1.6rem;
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+/* ===== Navigation ===== */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 18px;
+}
+
+nav a {
+    color: #38bdf8; /* Link color */
+    text-decoration: none; /* Remove underline */
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+nav a:hover {
+    color: #facc15;
+    text-decoration: underline;
+}
+
+/* ===== Main Layout ===== */
+main {
+    padding: 30px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+section {
+    background-color: #1e293b; /* Section background */;
+    margin-bottom: 30px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Paragraphs ===== */
+p {
+    color: #e5e7eb;
+    margin-bottom: 15px;
+}
+
+/* ===== Aside Styling ===== */
+aside {
+    background-color: #0f172a;
+    padding: 18px;
+    margin-top: 20px;
+    border-left: 5px solid #38bdf8;
+    border-radius: 6px;
+}
+
+aside h4 {
+    margin-top: 0;
+    color: #facc15;
+}
+
+/* ===== Lists ===== */
+ul li {
+    margin-bottom: 10px;
+}
+
+/* ===== Images ===== */
+figure {
+    text-align: center;
+    margin: 25px 0;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin-top: 8px;
+}
+
+/* ===== Blockquote ===== */
+blockquote {
+    background-color: #020617;
+    padding: 20px;
+    margin: 25px 0;
+    border-left: 6px solid #facc15;
+    font-style: italic;
+    color: #e5e7eb;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #020617;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #facc15;
+    text-decoration: underline;
+}
